@@ -11,7 +11,7 @@ I'm looking for **Summer 2027 internships** in robotics, perception or autonomy.
 ### Research
 
 **Low-light visual SLAM for UAVs** · M.S. Honors thesis · [ThesisPSU_Joshi](https://github.com/akkajoe/ThesisPSU_Joshi)
-Drones that navigate with a camera lose track of where they are in the dark. Standard image enhancers make frames look brighter, but I found they can make tracking worse, sometimes breaking it completely. I'm building a small enhancer trained to keep the details tracking depends on. On a test sequence it never saw during training, it cuts position error by about 40% compared to a widely used enhancer.
+Drones that navigate with a camera lose track of where they are in the dark. Standard image enhancers make frames look brighter, but I found they can make tracking worse, sometimes breaking it completely. I'm building a small enhancer trained to keep the details tracking depends on. In early tests on a sequence it never saw during training, it tracked more accurately than a widely used enhancer.
 `PyTorch` `ORB-SLAM3` `OpenCV` `C++`
 
 **Quantifying lighting consistency in Impressionist painting** · First author, *Computational Humanities Research* (Cambridge University Press, 2026) · [paper](https://www.cambridge.org/core/journals/computational-humanities-research/article/quantifying-lighting-consistency-in-impressionist-painting/9B297BDC8BE0949D9AF29585609EF3A3) · [code](https://github.com/akkajoe/impressionist-lighting) · [interactive site](https://akkajoe.github.io/lightVisualization/)
