@@ -11,8 +11,8 @@ I'm looking for **Summer 2027 internships** in robotics, perception or autonomy.
 ### Research
 
 **Low-light visual SLAM for UAVs** · M.S. Honors thesis · [ThesisPSU_Joshi](https://github.com/akkajoe/ThesisPSU_Joshi)
-I benchmarked ORB-SLAM3 and DSO on EuRoC drone data and reproduced published accuracy (4–5 cm ATE). Then I tested four existing enhancers across 16 synthetic low-light conditions. On real low-light footage, generic enhancement can break SLAM completely, with ORB-SLAM3 going from 460 keyframes to 0. To address that, I'm building a lightweight enhancer (~70K parameters) trained with a feature-preserving loss so it keeps what the tracker needs instead of just brightening the image. On the held-out MH_05 sequence it gets about 40% lower median ATE than Zero-DCE and tracks more poses.
-`PyTorch` `ORB-SLAM3` `DSO` `OpenCV` `C++` `CUDA`
+Drones that navigate with a camera lose track of where they are in the dark. Standard image enhancers make frames look brighter, but I found they can make tracking worse, sometimes breaking it completely. I'm building a small enhancer trained to keep the details tracking depends on. On a test sequence it never saw during training, it cuts position error by about 40% compared to a widely used enhancer.
+`PyTorch` `ORB-SLAM3` `OpenCV` `C++`
 
 **Quantifying lighting consistency in Impressionist painting** · First author, *Computational Humanities Research* (Cambridge University Press, 2026) · [paper](https://www.cambridge.org/core/journals/computational-humanities-research/article/quantifying-lighting-consistency-in-impressionist-painting/9B297BDC8BE0949D9AF29585609EF3A3) · [code](https://github.com/akkajoe/impressionist-lighting) · [interactive site](https://akkajoe.github.io/lightVisualization/)
 Generated HDR lighting maps for 1,394 paintings with a diffusion-based pipeline on the Bridges-2 HPC cluster, then compared lighting patterns across 12 Impressionist artists. James Z. Wang Research Group.
