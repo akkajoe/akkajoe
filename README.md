@@ -18,7 +18,7 @@ I benchmarked ORB-SLAM3 and DSO on EuRoC drone data and reproduced published acc
 Generated HDR lighting maps for 1,394 paintings with a diffusion-based pipeline on the Bridges-2 HPC cluster, then compared lighting patterns across 12 Impressionist artists. James Z. Wang Research Group.
 `Python` `diffusion models` `RANSAC` `SLURM`
 
-**DeliverC** · Co-author, SIGCSE TS 2026 · with Dr. Suman Saha
+**DeliverC** · Co-author, SIGCSE TS 2026 · with Dr. Suman Saha · [paper](https://dl.acm.org/doi/10.1145/3770762.3772509)
 A web-deployed educational game for pointer and memory tasks in C. I built the backend LLM response handling and the analytics pipeline for measuring student learning. 76% of the 500+ CMPSC 311 students who used it reported higher confidence and motivation.
 
 ### Experience
