@@ -39,8 +39,8 @@ Shot and edited photo sets of campus events, sports and student life for marketi
 I led the reconstruction side: a hands-off photogrammetry pipeline that goes from turntable captures (64MP Arducam on a Raspberry Pi) to a cleaned mesh of each cutting tool's fluted region. *(Private sponsor repo.)*
 `COLMAP` `Meshroom` `Raspberry Pi` `Python`
 
-**[Offline AR viewer](https://akkajoe.github.io/PortfolioWebsite2/#work)** · CMPEN 454 Computer Vision, Honors Option
-Places a virtual 3D box on a real tabletop in photos. COLMAP recovers the camera poses and a sparse point cloud, my own RANSAC fit finds the ground plane, and each box corner is transformed with that image's intrinsics and extrinsics so the box stays fixed on the plane from every viewpoint.
+**[Offline AR viewer](https://github.com/akkajoe/ar-viewer)** · CMPEN 454 Computer Vision, Honors Option
+Places a virtual 3D box on a pantry shelf across 24 photos. COLMAP recovers the camera poses and a sparse point cloud, my own RANSAC fit finds the ground plane, and each box corner is transformed with that image's intrinsics and extrinsics so the box stays fixed on the plane from every viewpoint.
 `MATLAB` `COLMAP` `RANSAC` `multi-view geometry`
 
 **CONTACT** · Interactive installation game with Prof. Andrew Hieronymi (School of Visual Arts)
